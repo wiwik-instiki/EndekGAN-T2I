@@ -14,4 +14,4 @@ The public numerical summary is insufficient for independently training the mode
 
 ## JOIG figure permission clarification (22 November 2026)
 
-The research contact has confirmed permission to reproduce the selected Endek illustration panels and author portraits in the JOIG manuscript. This does not authorize unrestricted redistribution of the full raw source image collection or checkpoints. Individual rights instruments were not independently inspected. The figure gallery remains an earlier manuscript export until synchronized with the final 14-page JOIG file.
+The research contact has confirmed permission to reproduce the selected Endek illustration panels and author portraits in the JOIG manuscript. This does not authorize unrestricted redistribution of the full raw source image collection or checkpoints. Individual rights instruments were not independently inspected. The paper_figures gallery is now synchronized to the final 14-page JOIG manuscript figures using per-file SHA-256 hashes recorded in paper_figures/FIGURE_MANIFEST.json.

@@ -30,3 +30,7 @@
 Repository figures provide aggregate grayscale FID, KID, LPIPS variability, and seam/FID trade-off. In the original private research archive, further real test images, generated outputs and repeated-tile comparisons support visual discussions but MUST NOT be uploaded without clearance.
 
 FID/KID are exploratory and not a verified semantic evaluation. LPIPS measured variation among generated samples for internal conditions; its absence for the external adapted baseline must be stated. CLIP cosine scores are a partial seed-42 diagnostic, not expert-verified image-prompt correctness. StyleGAN2-ADA was not trained in this final experiment.
+
+## JOIG final artwork synchronization (22 November 2026)
+
+Figures 1–10 are exact final JOIG Word-embedded raster artworks, with SHA-256, dimensions and captions recorded in paper_figures/FIGURE_MANIFEST.json. The original 21 model–seed runs, Table V, and RQ1–RQ3 results remain unchanged. Historical checkpoints were not reselected on the 36-image exclusion validation manifest.

@@ -41,7 +41,7 @@ class PaperGalleryTests(unittest.TestCase):
         self.assertIn("RUN_EXTERNAL_3_TRAINING = False",master)
     def test_no_full_original_raw_dataset_added(self):
         # Only manuscript-excerpt images and authorized synthesized figure panels.
-        self.assertEqual(len(list((ROOT/"paper_figures").glob("figure_*.png"))),9)
-        self.assertTrue((ROOT/"paper_figures"/"figure_10_repeated_tile_visualization.jpg").is_file())
+        self.assertEqual(len(list((ROOT/"paper_figures").glob("figure_*.png"))),10)
+        self.assertTrue((ROOT/"paper_figures"/"figure_10_repeated_tile_visualization.png").is_file())
 if __name__=="__main__":
     unittest.main()

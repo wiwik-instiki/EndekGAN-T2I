@@ -1,0 +1,30 @@
+{
+  "analysis_date": "2026-11-22",
+  "split": "EndekGAN_IEEE_V5_OUTPUT/fixed_split",
+  "train": 296,
+  "validation": 37,
+  "test": 37,
+  "cross_split_pairs_scanned": 23273,
+  "algorithm": "MD5 exact duplicate screening, 64-bit pHash/dHash candidate screening; SSIM for flagged pairs only",
+  "candidate_thresholds": {
+    "pHash_Hamming_at_most": 10,
+    "dHash_Hamming_at_most": 8
+  },
+  "exact_duplicate_cross_split_count": 0,
+  "hash_candidates_cross_split_count": 5,
+  "flagged_high_similarity_train_test_at_screen_thresholds": 0,
+  "one_high_similarity_training_validation_pair": {
+    "train": "flora/F-018-flora_122.jpg",
+    "validation": "flora/F-015-flora_133.jpg",
+    "ssim_gray256": 0.9265785286652213,
+    "pHash_HD": 8,
+    "dHash_HD": 4
+  },
+  "limitations": [
+    "Perceptual-hash candidate search can miss near-duplicates outside thresholds.",
+    "Only one candidate has high SSIM; no independently verified source-group disjointness.",
+    "Validation KID selected historical checkpoints; they have not been re-selected on 36-image exclusion manifest.",
+    "No claim of leakage-free validation or remedial retraining."
+  ],
+  "interpretation": "Original 37-image test split remains the reported evaluation population. A previously flagged decorative pair belonged to a different ancillary split, not V5."
+}

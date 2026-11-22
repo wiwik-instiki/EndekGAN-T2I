@@ -2,111 +2,131 @@
   {
     "figure": 1,
     "file": "paper_figures/figure_01_endek_dataset_samples.png",
-    "caption": "Representative Endek motifs: (a) flora, (b) fauna, (c) decorative, and (d) geometric. Grayscale display is for visual comparison only.",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "caption": "Representative RGB Balinese Endek motif samples from the four categories: (a) flora, (b) fauna, (c) decorative, and (d) geometric. All panels show real dataset images rather than generated outputs.",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image1.png",
     "pixels": [
-      754,
-      1248
+      1480,
+      2458
     ],
-    "sha256": "d2adb133595b802a389dea895361120b3d5c1943ffce3d8b42b1e5dfc427828c"
+    "sha256": "578d1d4d0ddf543d6f215f7e6dab4374c926a7079ef8017538e77d5b44381ecb",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   },
   {
     "figure": 2,
     "file": "paper_figures/figure_02_research_framework.png",
-    "caption": "Research framework of the EndekGAN-T2I study",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "caption": "Research framework of EndekGAN-T2I, illustrating dataset curation, structured Endek design-knowledge prompts, six internal conditioning and seam-aware configurations, an independently trained adapted DF-GAN–MiniLM comparator, and the evaluation procedures addressing RQ1–RQ3.",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image2.png",
     "pixels": [
-      1139,
-      556
+      2982,
+      1560
     ],
-    "sha256": "ea85eda53ad744c747e06e12ab45b58fe113e30d79e5ea0b56ac3889eee22f0c"
+    "sha256": "458a1e17614551ca855c62b7ddb2e5ca3affbe29a9b71c22614d3e12ed2b6e53",
+    "note": "Schematic illustration; AI-assisted illustration disclosed in JOIG manuscript"
   },
   {
     "figure": 3,
     "file": "paper_figures/figure_03_proposed_seam_aware_architecture.png",
-    "caption": "Proposed Seam-Aware EndekGAN-T2I. Colored modules distinguish domain-conditioned synthesis from the four-pixel opposing-border regularizer added to the generator loss.",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "caption": "Architecture of the proposed Seam-Aware EndekGAN-T2I. The framework integrates alternative Endek-oriented conditioning representations, independent generator and discriminator class embeddings and condition projectors, conditional image synthesis, and a four-pixel opposing-border consistency regularizer incorporated into the generator objective.",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image3.png",
     "pixels": [
-      1299,
-      732
+      2896,
+      1546
     ],
-    "sha256": "4553058a75f140044cce2340e284110de6b602d40473adf61a678f1b9226cca5"
+    "sha256": "136ae976ecdbc6de71af671628a85073c345b869ae3141cdaa30a4dd092b2a03",
+    "note": "Schematic illustration; AI-assisted illustration disclosed in JOIG manuscript"
   },
   {
     "figure": 4,
     "file": "paper_figures/figure_04_fid_comparison.png",
     "caption": "Exploratory class-macro FID across three seeds (mean ± sample SD; lower is better). Hatched bars denote the two seam-aware variants.",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image4.png",
     "pixels": [
-      1722,
-      917
+      3480,
+      1830
     ],
-    "sha256": "c68bee3c824a077b8f532a55ec4b64dadef418dadd70eb6f2da3291864fe6b9e"
+    "sha256": "ab43a411aec37294523c9085c7f804176173d1c4696f33ca55cec6a069cc466a",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   },
   {
     "figure": 5,
     "file": "paper_figures/figure_05_kid_comparison.png",
     "caption": "Exploratory class-macro KID across three seeds (mean ± sample SD; lower is better).",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image5.png",
     "pixels": [
-      1722,
-      917
+      3480,
+      1830
     ],
-    "sha256": "c70a1552cc19d9f17ce9792281f64cf1bb3735355202d0d50073e424a90b97c4"
+    "sha256": "93e2073c281a58ac6503106ba5319fc0388b3de67717f11b0a47d02c54b4ab9d",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   },
   {
     "figure": 6,
     "file": "paper_figures/figure_06_fid_seam_tradeoff.png",
     "caption": "Empirical FID–seam-gap trade-off. Each point represents one method averaged across three seeds; both axes favor smaller values.",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image6.png",
     "pixels": [
-      1744,
-      983
+      3480,
+      2040
     ],
-    "sha256": "0c87c309da54a1883de289ad3e6c21828c9d9860249fd2eb4dbe9b68533ca2bd"
+    "sha256": "2ef7c12ab05dd5f2f6fe2c4abe9577f011a86c8c63862e2075a0f91c9d2b6ddf",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   },
   {
     "figure": 7,
     "file": "paper_figures/figure_07_lpips_variability.png",
     "caption": "Within-model class-macro LPIPS variation for six internal configurations only (three-seed mean ± sample SD).",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image7.png",
     "pixels": [
-      1721,
-      841
+      3480,
+      1860
     ],
-    "sha256": "eada603789a9ff7f19f65d00e84a1eda41369286724b5b561b1091975e7b0a9c"
+    "sha256": "13760e32a5b909862ac9249277101c5095cf87a55eb0be1d294b470efc905e5c",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   },
   {
     "figure": 8,
     "file": "paper_figures/figure_08_conditioning_image_comparison.png",
     "caption": "Representative source-matched Endek images comparing real test patterns, category conditioning, Hash-Text, and Transformer; seed 42.",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image8.png",
     "pixels": [
-      1102,
-      1130
+      1354,
+      1380
     ],
-    "sha256": "bf7490ccaf34f3cf8337f7cfd6b6e17656050bcfd95fce622fe081856920bda5"
+    "sha256": "963e5cc8f5e72a6430ec21539c237cb0043bfd814e19da2d69407d451f261752",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   },
   {
     "figure": 9,
     "file": "paper_figures/figure_09_proposed_vs_baselines_images.png",
     "caption": "Actual Endek test images and generated counterparts under standard Transformer, proposed seam-aware Transformer, and adapted DF-GAN–MiniLM (seed 42). The DF-GAN latent noise is independent.",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image9.png",
     "pixels": [
-      1102,
-      1130
+      1354,
+      1390
     ],
-    "sha256": "4988a6626abd9e6abb44758ad36a7eee9d5a9d1b92269b7b3eb54c5a75686435"
+    "sha256": "d1c85e439e2549b177cbdfd6d41b70f257f771776cbb3605bdd7572d5813507d",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   },
   {
     "figure": 10,
-    "file": "paper_figures/figure_10_repeated_tile_visualization.jpg",
+    "file": "paper_figures/figure_10_repeated_tile_visualization.png",
     "caption": "Repeated-tile inspection of the archived proposed and baseline output configurations, seed 42; four repetitions reveal tile junctions.",
-    "source": "embedded-in-current-IEEE-manuscript",
+    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
+    "source_image": "word/media/image10.png",
     "pixels": [
-      1832,
-      2477
+      1354,
+      1834
     ],
-    "sha256": "a335e3bd66781203da0cf95af283a4d9e17246850fa9103a7b6532f6e2e258e4"
+    "sha256": "6ee420e090b457322fa9e45211afc593b38288ac24f0f2218b1dee43092c4a2d",
+    "note": "Image evidence from archived experimental workflow; not a new training result"
   }
 ]

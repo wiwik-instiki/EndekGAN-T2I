@@ -12,7 +12,7 @@ The research investigates Endek-specific structured textual conditioning, a four
 4. Click **Run All**. The default switches reanalyse the 21 archived model/seed results without training or downloading weights.
 5. See local_runs/reanalysis for generated tables, figures and the RQ1–RQ3 report. This folder is ignored by Git.
 
-The [GitHub root README](../README.md) displays ten earlier manuscript figure exports (Figure 1–10); final JOIG artwork synchronization remains pending; the [paper gallery](../paper_figures/) and [supplemental visual evidence](../supplementary_figures/) contain the image files. Use `scripts/replot_paper_quant_figures.py` to recompute figures 4–7 from archived public numerical evidence, or `scripts/export_figures_from_ieee_manuscript.py` to export exact figure images from an authorized local Word manuscript.
+The [GitHub root README](../README.md) displays ten exact final JOIG manuscript figure assets (Figure 1–10) verified through the public SHA-256 manifest; the [paper gallery](../paper_figures/) and [supplemental visual evidence](../supplementary_figures/) contain the image files. Use `scripts/replot_paper_quant_figures.py` to recompute figures 4–7 from archived public numerical evidence, or `scripts/export_figures_from_ieee_manuscript.py` to export exact figure images from an authorized local Word manuscript.
 
 The master notebook calls the actual source notebooks and scripts in chronological research order. It does not combine or alter their GAN layers. See docs/EXECUTION_MODES.md for enabling the full local pipeline.
 
@@ -60,3 +60,5 @@ FID/KID estimates are exploratory because only 37 real test images are available
 Original image files, checkpoints, private mappings, paper Word files, trained model weights, and third-party source trees are deliberately not included. This folder may be pushed only after the authors have verified image-data rights, code ownership, collaborator agreement, publisher rules, and the choice of repository visibility. **No open-source license is granted by this export.**
 
 See docs/EXECUTION_MODES.md and docs/DATA_RIGHTS.md.
+
+Final JOIG artwork can be checked against the manuscript with scripts/export_figures_from_joig_manuscript.py; the previous IEEE exporter is retained for history.
