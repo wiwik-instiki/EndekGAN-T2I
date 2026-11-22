@@ -1,9 +1,23 @@
-# EndekGAN-T2I: Seam-Aware Text-to-Image GAN for Balinese Endek Motif Synthesis under Limited Data
+# Seam-Aware Text-to-Image GAN for Balinese Endek Motifs: Boundary Continuity and Fidelity Trade-Offs
 
-**Research repository for an ongoing doctoral research study on limited-data conditional image synthesis and Balinese Endek textile motifs.** This page presents the final controlled experimental protocol and **all Figure 1–10 images embedded in the paper**, together with the research code used to train and evaluate internal conditioning variants, seam-aware configurations, and the independently adapted DF-GAN–MiniLM baseline.
+**Research repository for an ongoing doctoral research study on limited-data conditional image synthesis and Balinese Endek textile motifs.** This page presents the final controlled experimental protocol and an **earlier export of Figure 1–10**, pending replacement by pixel-identical final JOIG artwork, together with the research code used to train and evaluate internal conditioning variants, seam-aware configurations, and the independently adapted DF-GAN–MiniLM baseline.
 
 > **Research status:** 21 completed model–seed runs (six internal configurations plus an adapted external comparator, each across seeds 42, 123 and 2025). No additional or fabricated experiment is implied by repository regeneration. The class-macro FID/KID scores are exploratory because the held-out reference population has only 37 real images.
 
+
+## JOIG manuscript alignment and provenance (22 November 2026)
+
+**Submission-stage manuscript (not accepted or published):** Seam-Aware Text-to-Image GAN for Balinese Endek Motifs: Boundary Continuity and Fidelity Trade-Offs.
+
+**RQ matching:** RQ1 compares Category GAN, Hash-Text, and Transformer within the class-conditioned internal GAN backbone; RQ2 tests two matched opposing-border regularization pairs with and without class embeddings; RQ3 compares descriptively with independently adapted DF-GAN-MiniLM. The 21 historical model-seed runs and their original scores have not been changed.
+
+**Correct V5 split:** Published numbers use EndekGAN_IEEE_V5_OUTPUT/fixed_split (296 train/37 validation/37 test), not the separate auxiliary data-method split. Cross-split MD5/perceptual-hash screening with flagged-pair SSIM found one near-identical training/validation flora pair, F-018-flora_122.jpg versus F-015-flora_133.jpg, with SSIM 0.9266. No high-similarity train/test candidate was detected within screening thresholds. Because checkpoint selection used original validation KID, the train/validation similarity could bias model selection. A clean 36-image validation manifest exists but historical checkpoints have **not** been reselected or retrained using it.
+
+**Independent audit:** Frozen-output CPU InceptionV3 re-extraction of all 21 archived model/seed outputs reproduced the six internal configuration mean FIDs to within 0.0001; adapted DF-GAN differed by about 0.405 FID points. Deterministic 50-subset KID differed by up to about 0.0021 from historical stochastic values. This did **not** create new training runs or replace manuscript Table V. See [V5 audit report](research_reproducibility_2026/docs/JOIG_V5_AUDIT_AND_REEVALUATION_2026-11-22.md) and [per-model verification CSV](research_reproducibility_2026/results/joig_v5_frozen_output_cpu_reevaluation_2026-11-22.csv).
+
+**Figure synchronization notice:** The images displayed below are from the earlier IEEE-layout manuscript gallery; figures 1-3 especially do not yet match pixel-for-pixel the final colored JOIG artwork. Until the final figure package is imported, consider the figure gallery **provisional**. The quantitative results still align with the final JOIG paper.
+
+**Interpretation:** The small 37-image test population makes FID/KID exploratory. Better pixel-level outer-border continuity does not establish expert-confirmed Endek semantic fidelity, cultural validity, or weaving suitability. Selected image permissions and author approval have been confirmed by the researcher, not independently audited; the full raw dataset and checkpoints remain restricted.
 
 ## Scientific motivation and cultural context
 
@@ -13,7 +27,7 @@ The curated 370-image research collection (296 training / 37 validation / 37 tes
 
 The study shows that an explicit four-pixel opposing-border L1 penalty can lower a measured pixel-level seam gap by **39.8% with class embedding** and **45.6% without class embedding**, while exploratory FID/KID and measured perceptual variability may worsen. It therefore reports a **boundary-continuity versus image-fidelity/diversity trade-off**, not universal visual-quality superiority or independently validated text-to-image semantic accuracy.
 
-**Research status:** Manuscript in preparation for journal submission. This repository makes no claim of journal acceptance, peer-review endorsement or published DOI. Legacy materials using the earlier IEEE formatting are retained only as part of the research history.
+**Research status:** JOIG-formatted manuscript prepared for submission; not accepted or published. This repository makes no claim of journal acceptance, peer-review endorsement or published DOI. Legacy materials using the earlier IEEE formatting are retained only as part of the research history.
 
 **Prospective next stages (not completed or claimed as present results):** rights-cleared dataset expansion covering more motif families; independent Endek expert annotation and prompt validation; culturally appropriate generative evaluation; additional data-efficient baselines and seam/fidelity multi-objective learning; and expert-led assessment of possible textile-design or weaving implications. See [Research roadmap](docs/RESEARCH_ROADMAP.md).
 
@@ -46,9 +60,9 @@ The dataset comprises 370 unique images with a **296/37/37** fixed train/validat
 
 These are **three-seed means, not newly trained scores**. Standard deviations, per-seed values and matched comparisons are provided in [numerical results](research_reproducibility_2026/results/) and are regenerated by the master notebook. The seam score measures opposite outer-edge pixels and should never be interpreted as motif semantics, cultural validity, or weaving feasibility.
 
-## Full paper figure gallery — Figures 1–10
+## Figure gallery — earlier artwork pending final JOIG synchronization
 
-Every numbered image below is taken from the figure embedded in the research manuscript. **The displayed gallery mirrors the research manuscript's Figure 1–10 numbering.** Figure 1 combines the four category panels (a–d) extracted from Word; Figure 8–10 reproduce actual archived image comparisons for seed 42. Supplementary panels for seeds 123 and 2025 appear further down.
+Images below follow Figure 1-10 numbering but use earlier manuscript exports; see JOIG synchronization notice above. Figure 1 combines the four category panels (a–d) extracted from Word; Figure 8–10 reproduce actual archived image comparisons for seed 42. Supplementary panels for seeds 123 and 2025 appear further down.
 
 ### Figure 1. Dataset sampling (Flora, Fauna, Decorative, Geometric)
 
@@ -163,7 +177,7 @@ The following figure sets were produced from the same archived experiment output
 
 **Read first:** [Repository README for the full workflow](research_reproducibility_2026/README.md) · [Raw-image access and ethics](research_reproducibility_2026/docs/DATA_RIGHTS.md) · [Source provenance](research_reproducibility_2026/docs/SOURCE_MANIFEST.json).
 
-The public repository includes the **research manuscript's embedded images**, but does not include the full raw Endek corpus, trained checkpoints or private expert-rater mappings. Recreating image experiments from scratch requires authorized access to these source materials. Some panels depict example real Endek images; confirm image-release rights before pushing to a public repository.
+The public repository includes **an earlier manuscript's embedded figure images (not yet the final JOIG artwork)**, but does not include the full raw Endek corpus, trained checkpoints or private expert-rater mappings. Recreating image experiments from scratch requires authorized access to these source materials. Some panels depict example real Endek images; confirm image-release rights before pushing to a public repository.
 
 **Research limitations:** No completed blinded expert rating, motif-specific semantic compliance validation, or weaving trial is claimed. The multilingual CLIP diagnostic is available for seed 42 only. The original study did not produce a trained StyleGAN2-ADA comparator. The demonstrated improvement is opposing-border continuity; FID, KID, and perceptual variability can deteriorate.
 

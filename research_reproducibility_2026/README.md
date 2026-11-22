@@ -12,7 +12,7 @@ The research investigates Endek-specific structured textual conditioning, a four
 4. Click **Run All**. The default switches reanalyse the 21 archived model/seed results without training or downloading weights.
 5. See local_runs/reanalysis for generated tables, figures and the RQ1–RQ3 report. This folder is ignored by Git.
 
-The [GitHub root README](../README.md) displays all ten exact manuscript figures (Figure 1–10); the [paper gallery](../paper_figures/) and [supplemental visual evidence](../supplementary_figures/) contain the image files. Use `scripts/replot_paper_quant_figures.py` to recompute figures 4–7 from archived public numerical evidence, or `scripts/export_figures_from_ieee_manuscript.py` to export exact figure images from an authorized local Word manuscript.
+The [GitHub root README](../README.md) displays ten earlier manuscript figure exports (Figure 1–10); final JOIG artwork synchronization remains pending; the [paper gallery](../paper_figures/) and [supplemental visual evidence](../supplementary_figures/) contain the image files. Use `scripts/replot_paper_quant_figures.py` to recompute figures 4–7 from archived public numerical evidence, or `scripts/export_figures_from_ieee_manuscript.py` to export exact figure images from an authorized local Word manuscript.
 
 The master notebook calls the actual source notebooks and scripts in chronological research order. It does not combine or alter their GAN layers. See docs/EXECUTION_MODES.md for enabling the full local pipeline.
 

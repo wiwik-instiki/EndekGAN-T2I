@@ -1,6 +1,6 @@
 # Data, code, and image-rights restrictions
 
-This public-facing repository exports code and numerical summaries only. The curated Endek image dataset, copyrighted textile photos, expert-rated image panels, original evaluation image paths, pretrained model weights, checkpoints, private mappings, and full manuscripts are NOT distributed in this folder.
+This public-facing repository exports code, numerical summaries, and selected figure panels already visible in its paper_figures gallery; it does not provide the underlying full image corpus. The curated Endek image dataset, copyrighted textile photos, expert-rated image panels, original evaluation image paths, pretrained model weights, checkpoints, private mappings, and full manuscripts are NOT distributed in this folder.
 
 Before publishing:
 - Confirm image rights and informed authorization where relevant; if rights are limited, supply access instructions rather than publishing copyrighted assets.
@@ -11,3 +11,7 @@ Before publishing:
 - The blinded expert-rater identity mapping must never be disclosed to evaluators.
 
 The public numerical summary is insufficient for independently training the model from scratch; authorization to obtain the full raw dataset and pretrained models remains a separate prerequisite.
+
+## JOIG figure permission clarification (22 November 2026)
+
+The research contact has confirmed permission to reproduce the selected Endek illustration panels and author portraits in the JOIG manuscript. This does not authorize unrestricted redistribution of the full raw source image collection or checkpoints. Individual rights instruments were not independently inspected. The figure gallery remains an earlier manuscript export until synchronized with the final 14-page JOIG file.
