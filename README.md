@@ -1,4 +1,4 @@
-# Boundary Continuity versus Fidelity in Limited-Data Conditional GANs for Balinese Endek Motifs: An Empirical Study
+# Seam-Aware Text-to-Image GAN for Balinese Endek Motifs: Boundary Continuity and Fidelity Trade-Offs
 
 **Research repository for an ongoing doctoral research study on limited-data conditional image synthesis and Balinese Endek textile motifs.** This page presents the final controlled experimental protocol and the **10 final JOIG manuscript Figures 1–10** verified against the archived SHA-256 manifest, together with the research code used to train and evaluate internal conditioning variants, seam-aware configurations, and the independently adapted DF-GAN–MiniLM baseline.
 
@@ -7,7 +7,7 @@
 
 ## JOIG manuscript alignment and provenance (6 December 2026)
 
-**Submission-stage manuscript (not accepted or published):** Boundary Continuity versus Fidelity in Limited-Data Conditional GANs for Balinese Endek Motifs: An Empirical Study.
+**Submission-stage manuscript (not accepted or published):** Seam-Aware Text-to-Image GAN for Balinese Endek Motifs: Boundary Continuity and Fidelity Trade-Offs.
 
 **RQ matching:** RQ1 compares Category GAN, Hash-Text, and Transformer within the class-conditioned internal GAN backbone; RQ2 tests two matched opposing-border regularization pairs with and without class embeddings, plus a fixed edge-blending control, plus a fixed edge-blending control; RQ3 compares descriptively with independently adapted DF-GAN-MiniLM. The 21 historical model-seed runs and their original scores have not been changed.
 
@@ -76,21 +76,11 @@ These are **three-seed means, not newly trained scores**. Standard deviations, p
 
 Fixed edge-blend FID and full-feature KID: 341.40 and 0.2917 with class embedding; 274.82 and 0.1573 without class embedding. Both achieve zero edge gap by construction and outperform corresponding learned seam variants on these measures. This demonstrates a measurement limitation, not perceptually seamless motifs. Full-budget limited-data and periodic training, parameter sweep, and independent expert assessment remain open.
 
-## R3 supplementary evidence (6 December 2026)
+## R4 supplementary experimental protocol — 6 December 2026
 
-[Revision diagnostics and reproducibility files](research_reproducibility_2026/revision_diagnostics_20261206/README.md)
+The original title is retained. The study remains an empirical comparison, without a claim of general architectural superiority or verified semantic controllability.
 
-| Metric / analysis | Completed scope |
-|---|---|
-| Normalized gap, contrast, variance | 21 historical runs, 10,752 generated images and 37 real images |
-| Full-feature KID and reference bootstrap | 2,000 stratified reference draws; fixed outputs |
-| Pooled precision/recall | k=3; recall 0 for all configurations under this protocol |
-| Fixed edge blend | 6 evaluations, 3,072 existing outputs |
-| Clean validation sensitivity | 101 retained candidate files, 21/21 historical epochs retained |
-| External within-prompt LPIPS | 360 pairs; 0.45362 ± 0.04856 |
-| Short feasibility pilot | 3 × 50 steps, seed 42; validation only, no improved KID demonstrated |
-
-Fixed edge-blend FID and full-feature KID: 341.40 and 0.2917 with class embedding; 274.82 and 0.1573 without class embedding. Both achieve zero edge gap by construction and outperform corresponding learned seam variants on these measures. This demonstrates a measurement limitation, not perceptually seamless motifs. Full-budget limited-data and periodic training, parameter sweep, and independent expert assessment remain open.
+[Prospective R4 matched-budget protocol and run manifest](research_reproducibility_2026/r4_experiment_protocol/README.md). Twelve stage-A and 24 stage-B runs are prepared on the no-class path. Training uses the 296-image training partition and 36-image curated validation subset only. The first private Kaggle control run (seed 42, version 2) was queued at the last check; the next two submissions were blocked by the GPU-session limit. No R4 numerical results or full-budget completion are claimed. Historical R3 evidence remains unchanged.
 
 ## Full JOIG paper figure gallery — Figures 1–10
 
