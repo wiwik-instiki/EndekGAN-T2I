@@ -2,131 +2,131 @@
   {
     "figure": 1,
     "file": "paper_figures/figure_01_endek_dataset_samples.png",
-    "caption": "Representative RGB Balinese Endek motif samples from the four categories: (a) flora, (b) fauna, (c) decorative, and (d) geometric. All panels show real dataset images rather than generated outputs.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image1.png",
+    "sha256": "578d1d4d0ddf543d6f215f7e6dab4374c926a7079ef8017538e77d5b44381ecb",
+    "bytes": 4204083,
+    "caption": "Fig. 1. Representative RGB Balinese Endek motif samples from the four categories: (a) flora, (b) fauna, (c) decorative, and (d) geometric. All panels show real dataset images rather than generated outputs.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
       1480,
       2458
     ],
-    "sha256": "578d1d4d0ddf543d6f215f7e6dab4374c926a7079ef8017538e77d5b44381ecb",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 2,
     "file": "paper_figures/figure_02_research_framework.png",
-    "caption": "Research framework of EndekGAN-T2I, illustrating dataset curation, structured Endek design-knowledge prompts, six internal conditioning and seam-aware configurations, an independently trained adapted DF-GAN–MiniLM comparator, and the evaluation procedures addressing RQ1–RQ3.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image2.png",
+    "sha256": "f2f89d5134c7db5ecf2611596d809bd0372771f59089aba4605a318af9aa328b",
+    "bytes": 1199619,
+    "caption": "Fig. 2. Executed research framework, including the 21 trained model–seed runs, validation-only sensitivity analysis using 36 images and 101 retained checkpoint files, and six supplementary fixed edge-blend evaluations. Literature-only methods are not experimental baselines. Programmatic schematic prepared using code developed with OpenAI ChatGPT (GPT-6.2) assistance.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
-      2982,
-      1560
+      4200,
+      3000
     ],
-    "sha256": "458a1e17614551ca855c62b7ddb2e5ca3affbe29a9b71c22614d3e12ed2b6e53",
-    "note": "Schematic illustration; AI-assisted illustration disclosed in JOIG manuscript"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 3,
     "file": "paper_figures/figure_03_proposed_seam_aware_architecture.png",
-    "caption": "Architecture of the proposed Seam-Aware EndekGAN-T2I. The framework integrates alternative Endek-oriented conditioning representations, independent generator and discriminator class embeddings and condition projectors, conditional image synthesis, and a four-pixel opposing-border consistency regularizer incorporated into the generator objective.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image3.png",
+    "sha256": "542b5642ea0203dc088c365f8bc0ebfaeaf5ee5601aff1ff01083b9c159f082f",
+    "bytes": 692456,
+    "caption": "Fig. 3. Matched Transformer-conditioned GAN control (a) and seam-regularized configuration (b). Both use independent generator and discriminator condition projectors and the same backbone. The amber branch identifies the tested four-pixel opposing-strip penalty added only to the generator objective (seam coefficient 0.5 versus 0). Class-disabled variants replace class embeddings with zero vectors. Programmatic schematic prepared using code developed with OpenAI ChatGPT (GPT-6.2) assistance.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
-      2896,
-      1546
+      4200,
+      2820
     ],
-    "sha256": "136ae976ecdbc6de71af671628a85073c345b869ae3141cdaa30a4dd092b2a03",
-    "note": "Schematic illustration; AI-assisted illustration disclosed in JOIG manuscript"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 4,
     "file": "paper_figures/figure_04_fid_comparison.png",
-    "caption": "Exploratory class-macro FID across three seeds (mean ± sample SD; lower is better). Hatched bars denote the two seam-aware variants.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image4.png",
+    "sha256": "ab43a411aec37294523c9085c7f804176173d1c4696f33ca55cec6a069cc466a",
+    "bytes": 181227,
+    "caption": "Fig. 4. Exploratory class-macro FID across three seeds (mean ± sample SD; lower is better). Hatched bars denote the two seam-aware variants.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
       3480,
       1830
     ],
-    "sha256": "ab43a411aec37294523c9085c7f804176173d1c4696f33ca55cec6a069cc466a",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 5,
     "file": "paper_figures/figure_05_kid_comparison.png",
-    "caption": "Exploratory class-macro KID across three seeds (mean ± sample SD; lower is better).",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image5.png",
+    "sha256": "93e2073c281a58ac6503106ba5319fc0388b3de67717f11b0a47d02c54b4ab9d",
+    "bytes": 177455,
+    "caption": "Fig. 5. Exploratory class-macro KID across three seeds (mean ± sample SD; lower is better).",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
       3480,
       1830
     ],
-    "sha256": "93e2073c281a58ac6503106ba5319fc0388b3de67717f11b0a47d02c54b4ab9d",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 6,
     "file": "paper_figures/figure_06_fid_seam_tradeoff.png",
-    "caption": "Empirical FID–seam-gap trade-off. Each point represents one method averaged across three seeds; both axes favor smaller values.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image6.png",
+    "sha256": "2ef7c12ab05dd5f2f6fe2c4abe9577f011a86c8c63862e2075a0f91c9d2b6ddf",
+    "bytes": 241469,
+    "caption": "Fig. 6. Empirical FID–seam-gap trade-off. Each point represents one method averaged across three seeds; both axes favor smaller values.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
       3480,
       2040
     ],
-    "sha256": "2ef7c12ab05dd5f2f6fe2c4abe9577f011a86c8c63862e2075a0f91c9d2b6ddf",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 7,
     "file": "paper_figures/figure_07_lpips_variability.png",
-    "caption": "Within-model class-macro LPIPS variation for six internal configurations only (three-seed mean ± sample SD).",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image7.png",
+    "sha256": "608ff261b73cd5134b8fb3a96041a0ee91ef7034f88177f95c5cc8397c90bfad",
+    "bytes": 64657,
+    "caption": "Fig. 7. Within-prompt class-macro LPIPS for six internal configurations and the adapted DF-GAN–MiniLM comparator (three-seed mean ± sample SD; 120 pairs per seed). Higher values indicate greater perceptual variability, not necessarily fidelity or semantic accuracy. NC denotes no class embedding.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
-      3480,
-      1860
+      1283,
+      1089
     ],
-    "sha256": "13760e32a5b909862ac9249277101c5095cf87a55eb0be1d294b470efc905e5c",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 8,
     "file": "paper_figures/figure_08_conditioning_image_comparison.png",
-    "caption": "Representative source-matched Endek images comparing real test patterns, category conditioning, Hash-Text, and Transformer; seed 42.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image8.png",
+    "sha256": "963e5cc8f5e72a6430ec21539c237cb0043bfd814e19da2d69407d451f261752",
+    "bytes": 2725338,
+    "caption": "Fig. 8. Representative source-matched Endek images comparing real test patterns, category conditioning, Hash-Text, and Transformer; seed 42.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
       1354,
       1380
     ],
-    "sha256": "963e5cc8f5e72a6430ec21539c237cb0043bfd814e19da2d69407d451f261752",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 9,
     "file": "paper_figures/figure_09_proposed_vs_baselines_images.png",
-    "caption": "Actual Endek test images and generated counterparts under standard Transformer, proposed seam-aware Transformer, and adapted DF-GAN–MiniLM (seed 42). The DF-GAN latent noise is independent.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image9.png",
+    "sha256": "d1c85e439e2549b177cbdfd6d41b70f257f771776cbb3605bdd7572d5813507d",
+    "bytes": 2091189,
+    "caption": "Fig. 9. Actual Endek test images and generated counterparts under standard Transformer, seam-regularized Transformer and adapted DF-GAN–MiniLM (seed 42). The DF-GAN latent noise is independent.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
       1354,
       1390
     ],
-    "sha256": "d1c85e439e2549b177cbdfd6d41b70f257f771776cbb3605bdd7572d5813507d",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   },
   {
     "figure": 10,
     "file": "paper_figures/figure_10_repeated_tile_visualization.png",
-    "caption": "Repeated-tile inspection of the archived proposed and baseline output configurations, seed 42; four repetitions reveal tile junctions.",
-    "source": "exact embedded figure from EndekGAN_T2I_JOIG_SUBMISSION_FINAL_COLOR_2026-11-22.docx",
-    "source_image": "word/media/image10.png",
+    "sha256": "6ee420e090b457322fa9e45211afc593b38288ac24f0f2218b1dee43092c4a2d",
+    "bytes": 3478305,
+    "caption": "Fig. 10. Repeated-tile inspection of archived seam-regularized and control output configurations, seed 42; four repetitions reveal tile junctions.",
+    "source": "exact embedded artwork from current R3 JOIG author-review manuscript",
     "pixels": [
       1354,
       1834
     ],
-    "sha256": "6ee420e090b457322fa9e45211afc593b38288ac24f0f2218b1dee43092c4a2d",
-    "note": "Image evidence from archived experimental workflow; not a new training result"
+    "note": "R3 author-review; experimental artwork or programmatic schematic; no new full-budget training"
   }
 ]

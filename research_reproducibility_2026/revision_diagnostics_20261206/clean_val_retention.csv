@@ -1,0 +1,22 @@
+run,historical_epoch,historical_clean_KID,selected_epoch,selected_clean_KID,selected_checkpoint,candidate_count,changed,retained_checkpoint
+cat_123,200,0.14117344392031,200,0.1411724921886965,checkpoint_epoch_0200_cat.pth,5,False,historical validation-selected checkpoint
+cat_2025,200,0.1642950723713219,200,0.1642950112126691,checkpoint_epoch_0200_cat.pth,5,False,historical validation-selected checkpoint
+cat_42,230,0.0916970682511855,230,0.0916970682511855,checkpoint_best_val_KID_cat.pth,6,False,historical validation-selected checkpoint
+hash_text_123,200,0.1017248862897308,200,0.1017248862897308,checkpoint_best_val_KID_hash_text.pth,5,False,historical validation-selected checkpoint
+hash_text_2025,200,0.1667126912265097,200,0.1667107002180126,checkpoint_epoch_0200_hash_text.pth,5,False,historical validation-selected checkpoint
+hash_text_42,220,0.1509569585429044,220,0.1509569585429044,checkpoint_best_val_KID_hash_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_123,240,0.2056319921723899,240,0.2056319921723899,checkpoint_best_val_KID_transformer_text.pth,6,False,historical validation-selected checkpoint
+transformer_text_2025,200,0.2478566523649998,200,0.2478563860760276,checkpoint_epoch_0200_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_42,220,0.1899795834263522,220,0.1899795834263522,checkpoint_best_val_KID_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_noclass_123,250,0.0816733602314934,250,0.0816730584904039,checkpoint_epoch_0250_transformer_text.pth,6,False,historical validation-selected checkpoint
+transformer_text_noclass_2025,220,0.1354146297468239,220,0.1354146297468239,checkpoint_best_val_KID_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_noclass_42,320,0.1382259245537183,320,0.1382259245537183,checkpoint_best_val_KID_transformer_text.pth,7,False,historical validation-selected checkpoint
+transformer_text_seam_123,200,0.1661089262185902,200,0.1661089262185902,checkpoint_best_val_KID_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_seam_2025,210,0.2130502071246578,210,0.2130502071246578,checkpoint_best_val_KID_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_seam_42,210,0.2216528871435912,210,0.2216528871435912,checkpoint_best_val_KID_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_seam_noclass_123,200,0.1953114437591838,200,0.1953090820565117,checkpoint_epoch_0200_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_seam_noclass_2025,200,0.1976281975132647,200,0.1976281975132647,checkpoint_best_val_KID_transformer_text.pth,5,False,historical validation-selected checkpoint
+transformer_text_seam_noclass_42,210,0.2167971563370625,210,0.2167971563370625,checkpoint_best_val_KID_transformer_text.pth,5,False,historical validation-selected checkpoint
+DFGAN_MiniLM_seed_42,100,0.1665477501629912,100,0.1665477501629912,best_validation_kid.pth,2,False,historical validation-selected checkpoint
+DFGAN_MiniLM_seed_123,100,0.1621669987924026,100,0.1621669987924026,best_validation_kid.pth,2,False,historical validation-selected checkpoint
+DFGAN_MiniLM_seed_2025,160,0.1616818531321238,160,0.1616818531321238,best_validation_kid.pth,2,False,historical validation-selected checkpoint
