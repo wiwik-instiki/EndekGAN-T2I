@@ -215,7 +215,7 @@ g=Generator(disable_class=CFG['disable_class']);d=Discriminator(disable_class=CF
 g.apply(init);d.apply(init)
 if CFG['mode']=='periodic':g=periodicize(g)
 g=g.to(device);d=d.to(device);ema=copy.deepcopy(g).eval();ema.requires_grad_(False)
-optg=torch.optim.Adam(g.parameters(),lr=2e-4,betas=(0,.999));optd=torch.optim.Adam(d.parameters(),lr=1e-4,betas=(0,.999))
+optg=torch.optim.Adam(g.parameters(),lr=2e-4,betas=(0.0,.999));optd=torch.optim.Adam(d.parameters(),lr=1e-4,betas=(0.0,.999))
 aug=dcolor if CFG['mode']=='diffaugment_color' else identity
 net=FrechetInceptionDistance(feature=2048,normalize=False).inception.eval().to(device)
 def feats(t):

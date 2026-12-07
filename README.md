@@ -80,7 +80,7 @@ Fixed edge-blend FID and full-feature KID: 341.40 and 0.2917 with class embeddin
 
 The original title is retained. The study remains an empirical comparison, without a claim of general architectural superiority or verified semantic controllability.
 
-[Prospective R4 matched-budget protocol and run manifest](research_reproducibility_2026/r4_experiment_protocol/README.md). Twelve stage-A and 24 stage-B runs are prepared on the no-class path. Training uses the 296-image training partition and 36-image curated validation subset only. The first private Kaggle control run (seed 42, version 2) was queued at the last check; the next two submissions were blocked by the GPU-session limit. No R4 numerical results or full-budget completion are claimed. Historical R3 evidence remains unchanged.
+[Prospective R4 matched-budget protocol and run manifest](research_reproducibility_2026/r4_experiment_protocol/README.md). Twelve stage-A and 24 stage-B runs are prepared on the no-class path. Training uses the 296-image training partition and 36-image curated validation subset only. The first private Kaggle control run (seed 42) failed before training in version 2 because of Adam beta type compatibility; the numerically identical float-valued correction was submitted as version 3 and remained queued at the 7 December 2026 08:21 WIB check. Two earlier submissions were blocked by the GPU-session limit. No R4 numerical results or full-budget completion are claimed. Historical R3 evidence remains unchanged.
 
 ## Full JOIG paper figure gallery — Figures 1–10
 

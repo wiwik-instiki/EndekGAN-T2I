@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-06T22:57:01.624279+00:00",
+  "kernel": "agusperdana/joig-r4-control-s42",
+  "previous_version": 2,
+  "previous_status": "ERROR",
+  "gpu_observed": "Tesla T4",
+  "cause": "Adam requires both beta values to be floats",
+  "new_version": 3,
+  "new_status": "QUEUED",
+  "training_results_verified": 0,
+  "protocol_changed": false
+}
