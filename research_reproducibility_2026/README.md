@@ -12,7 +12,7 @@ The research investigates Endek-specific structured textual conditioning, a four
 4. Click **Run All**. The default switches reanalyse the 21 archived model/seed results without training or downloading weights.
 5. See local_runs/reanalysis for generated tables, figures and the RQ1–RQ3 report. This folder is ignored by Git.
 
-The [GitHub root README](../README.md) displays ten exact final JOIG manuscript figure assets (Figure 1–10) verified through the public SHA-256 manifest; the [paper gallery](../paper_figures/) and [supplemental visual evidence](../supplementary_figures/) contain the image files. Use `scripts/replot_paper_quant_figures.py` to recompute figures 4–7 from archived public numerical evidence, or `scripts/export_figures_from_ieee_manuscript.py` to export exact figure images from an authorized local Word manuscript.
+The [GitHub root README](../README.md) displays ten exact research figure assets (Figure 1–10) verified through the public SHA-256 manifest; the [paper gallery](../paper_figures/) and [supplemental visual evidence](../supplementary_figures/) contain the image files. Use `scripts/replot_paper_quant_figures.py` to recompute figures 4–7 from archived public numerical evidence, or `scripts/export_figures_from_ieee_manuscript.py` to export exact figure images from an authorized local Word manuscript.
 
 The master notebook calls the actual source notebooks and scripts in chronological research order. It does not combine or alter their GAN layers. See docs/EXECUTION_MODES.md for enabling the full local pipeline.
 
@@ -29,7 +29,7 @@ The master notebook calls the actual source notebooks and scripts in chronologic
 | 6 | scripts/reanalyze_evidence.py | Fully public three-seed numerical recalculation |
 | 7 | results/ and figures/ | Auditable public summary of the reported experiment |
 
-The original CPU and CUDA execution stages belong to the **same study**, not separately reported methods. Historical prototype/recovery notebooks are intentionally excluded from this new-paper publication package. Seed-2025 external recovery was an independent restart following a damaged optimizer state; it is not a fourth seed or a resumed epoch-125 checkpoint.
+The original CPU and CUDA execution stages belong to the **same study**, not separately reported methods. Historical prototype/recovery notebooks are intentionally excluded from the completed experimental protocol. Seed-2025 external recovery was an independent restart following a damaged optimizer state; it is not a fourth seed or a resumed epoch-125 checkpoint.
 
 ## Verified experimental population
 
@@ -42,7 +42,7 @@ The original CPU and CUDA execution stages belong to the **same study**, not sep
 
 ## Main experimentally supported result
 
-With class embedding, the seam-aware regularizer reduced mean outer-edge discontinuity from 0.07910 to 0.04766 (39.8%). Without class embedding, the reduction was 45.6%. Under the class-conditioned comparison, FID increased from 346.76 to 360.34, KID from 0.29815 to 0.33627, and within-model LPIPS variability fell from 0.26436 to 0.17686. The adapted external comparator yielded FID 278.77 and KID 0.16988 but a higher mean edge gap of 0.13176. Thus, the outcome is a measurable fidelity–diversity–continuity trade-off.
+With class embedding, the seam-aware regularizer reduced mean outer-edge discontinuity from 0.07910 to 0.04766 (39.7% based on rounded means). Without class embedding, the reduction was 45.6%. Under the class-conditioned comparison, FID increased from 346.76 to 360.34, KID from 0.29815 to 0.33627, and within-model LPIPS variability fell from 0.26436 to 0.17686. The adapted external comparator yielded FID 278.77 and KID 0.16988 but a higher mean edge gap of 0.13176. Thus, the outcome is a measurable fidelity–diversity–continuity trade-off.
 
 ## Directory
 
@@ -53,12 +53,12 @@ With class embedding, the seam-aware regularizer reduced mean outer-edge discont
 - docs/: source hashes, experimental mapping, execution prerequisites, data-rights warning, and limitations.
 - local_runs/: ignored local output for a new execution; created by default in the first Run All.
 
-## Explicit limitations and publication checks
+## Limitations and data access
 
-FID/KID estimates are exploratory because only 37 real test images are available. A reduced outer-edge gap does not establish Endek motif recognizability, cultural authenticity, semantic prompt adherence, or weaving feasibility. Multilingual CLIP diagnostics only exist for seed 42; no completed blinded expert assessments exist. StyleGAN2-ADA was **not trained** in this final protocol and must not appear as a completed comparator.
+FID/KID estimates are exploratory because only 37 real test images are available. A reduced outer-edge gap does not establish Endek motif recognizability, cultural authenticity, semantic prompt adherence, or weaving feasibility. The single-seed CLIP diagnostic is excluded from the reported evaluation; no completed blinded expert assessments exist. StyleGAN2-ADA was **not trained** in this final protocol and must not appear as a completed comparator.
 
-Original image files, checkpoints, private mappings, paper Word files, trained model weights, and third-party source trees are deliberately not included. This folder may be pushed only after the authors have verified image-data rights, code ownership, collaborator agreement, publisher rules, and the choice of repository visibility. **No open-source license is granted by this export.**
+Original image files, checkpoints, private mappings, paper Word files, trained model weights, and third-party source trees are deliberately not included. Access and reuse remain subject to image-data rights, code ownership and collaborator agreement. **No open-source license is granted by this export.**
 
 See docs/EXECUTION_MODES.md and docs/DATA_RIGHTS.md.
 
-Final JOIG artwork can be checked against the manuscript with scripts/export_figures_from_joig_manuscript.py; the previous IEEE exporter is retained for history.
+The main figure gallery is verified against the research manuscript using SHA-256.
