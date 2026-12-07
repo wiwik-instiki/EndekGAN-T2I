@@ -5,17 +5,17 @@
 > **Research status:** 21 completed model–seed runs (six internal configurations plus an adapted external comparator, each across seeds 42, 123 and 2025). No additional or fabricated experiment is implied by repository regeneration. The class-macro FID/KID scores are exploratory because the held-out reference population has only 37 real images.
 
 
-## JOIG manuscript alignment and provenance (6 December 2026)
+## JOIG manuscript alignment and provenance (7 December 2026)
 
 **Submission-stage manuscript (not accepted or published):** Seam-Aware Text-to-Image GAN for Balinese Endek Motifs: Boundary Continuity and Fidelity Trade-Offs.
 
-**RQ matching:** RQ1 compares Category GAN, Hash-Text, and Transformer within the class-conditioned internal GAN backbone; RQ2 tests two matched opposing-border regularization pairs with and without class embeddings, plus a fixed edge-blending control, plus a fixed edge-blending control; RQ3 compares descriptively with independently adapted DF-GAN-MiniLM. The 21 historical model-seed runs and their original scores have not been changed.
+**RQ matching:** RQ1 compares Category GAN, Hash-Text, and Transformer within the class-conditioned internal GAN backbone; RQ2 tests two matched opposing-border regularization pairs with and without class embeddings, plus a fixed edge-blending control; RQ3 compares descriptively with independently adapted DF-GAN-MiniLM. The 21 historical model-seed runs and their original scores have not been changed.
 
 **Correct V5 split:** Published numbers use EndekGAN_IEEE_V5_OUTPUT/fixed_split (296 train/37 validation/37 test), not the separate auxiliary data-method split. Cross-split MD5/perceptual-hash screening with flagged-pair SSIM found one near-identical training/validation flora pair, F-018-flora_122.jpg versus F-015-flora_133.jpg, with SSIM 0.9266. No high-similarity train/test candidate was detected within screening thresholds. Because checkpoint selection used original validation KID, the train/validation similarity could bias model selection. A 36-image validation sensitivity analysis evaluated 101 saved checkpoint files across all 21 runs. All minimum-KID epochs matched historical selections; original files and outputs retained.
 
 **Independent audit:** Frozen-output CPU InceptionV3 re-extraction of all 21 archived model/seed outputs reproduced the six internal configuration mean FIDs to within 0.0001; adapted DF-GAN differed by about 0.405 FID points. Deterministic 50-subset KID differed by up to about 0.0021 from historical stochastic values. This did **not** create new training runs or replace manuscript Table V. See [V5 audit report](research_reproducibility_2026/docs/JOIG_V5_AUDIT_AND_REEVALUATION_2026-11-22.md) and [per-model verification CSV](research_reproducibility_2026/results/joig_v5_frozen_output_cpu_reevaluation_2026-11-22.csv).
 
-**Figure synchronization notice:** Figures 1–10 now match the embedded raster artwork in the current R3 author-review Word manuscript, verified through the per-figure SHA-256 manifest. Fig. 2 and Fig. 3 are the colored final schematics; generated-image figures remain based on archived experiments. Original scores and model training records are unchanged.
+**Figure synchronization notice:** Figures 1–10 now match the embedded raster artwork in the R6 submission candidate (artwork unchanged from R5), verified through the per-figure SHA-256 manifest. Fig. 2 and Fig. 3 are the colored final schematics; generated-image figures remain based on archived experiments. Original scores and model training records are unchanged.
 
 **Interpretation:** The small 37-image test population makes FID/KID exploratory. Better pixel-level outer-border continuity does not establish expert-confirmed Endek semantic fidelity, cultural validity, or weaving suitability. Selected image permissions and author approval have been confirmed by the researcher, not independently audited; the full raw dataset and checkpoints remain restricted.
 
@@ -27,7 +27,7 @@ The curated 370-image research collection (296 training / 37 validation / 37 tes
 
 The study shows that an explicit four-pixel opposing-border L1 penalty can lower a measured pixel-level seam gap by **39.7% with class embedding (from rounded means)** and **45.6% without class embedding**, while exploratory FID/KID and measured perceptual variability may worsen. It therefore reports a **boundary-continuity versus image-fidelity/diversity trade-off**, not universal visual-quality superiority or independently validated text-to-image semantic accuracy.
 
-**Research status:** JOIG-formatted manuscript under author/promotor review; submission on hold, not accepted or published. This repository makes no claim of journal acceptance, peer-review endorsement or published DOI. Legacy materials using the earlier IEEE formatting are retained only as part of the research history.
+**Research status:** JOIG-formatted R6 submission candidate based on completed evidence; not submitted, accepted or published at this update. This repository makes no claim of journal acceptance, peer-review endorsement or published DOI. Legacy materials using the earlier IEEE formatting are retained only as part of the research history.
 
 **Prospective next stages (not completed or claimed as present results):** rights-cleared dataset expansion covering more motif families; independent Endek expert annotation and prompt validation; culturally appropriate generative evaluation; additional data-efficient baselines and seam/fidelity multi-objective learning; and expert-led assessment of possible textile-design or weaving implications. See [Research roadmap](docs/RESEARCH_ROADMAP.md).
 
@@ -76,11 +76,11 @@ These are **three-seed means, not newly trained scores**. Standard deviations, p
 
 Fixed edge-blend FID and full-feature KID: 341.40 and 0.2917 with class embedding; 274.82 and 0.1573 without class embedding. Both achieve zero edge gap by construction and outperform corresponding learned seam variants on these measures. This demonstrates a measurement limitation, not perceptually seamless motifs. Full-budget limited-data and periodic training, parameter sweep, and independent expert assessment remain open.
 
-## R4 supplementary experimental protocol — 6 December 2026
+## Future research — R4 supplementary experimental protocol
 
-The original title is retained. The study remains an empirical comparison, without a claim of general architectural superiority or verified semantic controllability.
+The present article freezes its evidence at the 21 completed historical runs and verified diagnostics above. The original title is retained; the contribution is the controlled boundary–fidelity analysis and the demonstration that an edge metric can be improved without learning motif structure. Periodic and latent-tiling architectures, stronger limited-data training, parameter sweeps, prompt interventions, and independent blinded expert evaluation belong to subsequent research; they are not results of this article.
 
-[Prospective R4 matched-budget protocol and run manifest](research_reproducibility_2026/r4_experiment_protocol/README.md). Twelve stage-A and 24 stage-B runs are prepared on the no-class path. Training uses the 296-image training partition and 36-image curated validation subset only. The first private Kaggle control run (seed 42) failed before training in version 2 because of Adam beta type compatibility; the numerically identical float-valued correction was submitted as version 3 and remained queued at the 7 December 2026 08:21 WIB check. Two earlier submissions were blocked by the GPU-session limit. No R4 numerical results or full-budget completion are claimed. Historical R3 evidence remains unchanged.
+[Prospective R4 matched-budget protocol and run manifest](research_reproducibility_2026/r4_experiment_protocol/README.md). Twelve stage-A and 24 stage-B runs are prepared on the no-class path. Training uses the 296-image training partition and 36-image curated validation subset only. The first private Kaggle control run (seed 42) failed before training in version 2 because of Adam beta type compatibility. The float-valued correction preserves the optimizer settings. After cancellation of the prolonged version-3 queue, version 4 entered RUNNING on 7 December 2026; no R4 numerical results or full-budget completion are claimed in this article. Historical evidence remains unchanged.
 
 ## Full JOIG paper figure gallery — Figures 1–10
 

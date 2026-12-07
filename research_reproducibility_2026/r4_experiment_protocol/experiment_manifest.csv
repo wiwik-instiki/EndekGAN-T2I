@@ -1,5 +1,5 @@
 stage,name,mode,seed,disable_class,lambda,band,kernel,submission_status,status_checked_utc
-A,control,control,42,True,0,4,agusperdana/joig-r4-control-s42,QUEUED_VERSION_3,2026-12-06T22:57:01.624279+00:00
+A,control,control,42,True,0,4,agusperdana/joig-r4-control-s42,RUNNING_VERSION_4,2026-12-07T01:57:02.855612+00:00
 A,diffcolor,diffaugment_color,42,True,0,4,agusperdana/joig-r4-diffcolor-s42,BLOCKED_GPU_SESSION_LIMIT,2026-12-06T15:44:51.533192+00:00
 A,periodic,periodic,42,True,0,4,agusperdana/joig-r4-periodic-s42,BLOCKED_GPU_SESSION_LIMIT,2026-12-06T15:44:51.533192+00:00
 A,seam-l050-b4,control,42,True,0.5,4,agusperdana/joig-r4-seam-l050-b4-s42,PREPARED_NOT_SUBMITTED,2026-12-06T15:44:51.533192+00:00
